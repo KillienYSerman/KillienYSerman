@@ -12,6 +12,7 @@ Fav artist(by genre)
 
 ⊹EDM/Alt pop/Hyperpop
 - Tiffany day
+- Ninajirachi
 - Porter Robinson
 - Underscores
 - After
