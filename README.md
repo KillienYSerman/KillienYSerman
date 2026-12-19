@@ -1,5 +1,3 @@
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31abzimpmabemebpsffuarrerapq&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
 <img width="736" height="1040" alt="1000078160" src="https://github.com/user-attachments/assets/2fdb353a-2f6c-4536-9de3-9c2f1a2023da" />
 
 
@@ -7,6 +5,8 @@
 ⊹ He/Him
 
 ⊹ Friends call me Sand, Ks, Sandy, Piss                chamber lifeguard 
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31abzimpmabemebpsffuarrerapq&cover_image=true&theme=spotify-embed&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=ffffff&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
 Fav artist(by genre)
 
